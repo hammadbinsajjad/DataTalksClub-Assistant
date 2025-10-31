@@ -1,0 +1,7 @@
+Django
+djangorestframework
+djangorestframework-simplejwt
+djoser
+django-cors-headers
+google-genai
+llama-index-storage-chat-store-postgres
